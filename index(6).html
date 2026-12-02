@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEN WEBLINKS | Internet & Network Solutions in Eldoret</title>
+  <meta name="description" content="DEN WEBLINKS provides fibre internet, Wi-Fi installation, fibre optic splicing, networking and maintenance services in Eldoret, Kenya.">
+  <meta name="keywords" content="DEN WEBLINKS, fibre internet Eldoret, WiFi installation, fibre splicing, networking Kenya">
+  <meta name="author" content="DEN WEBLINKS">
+  <meta name="theme-color" content="#071a38">
+  <style>
+    :root{--navy:#071a38;--blue:#0878df;--light-blue:#eaf4ff;--white:#fff;--dark:#17243a;--grey:#64748b;--light:#f5f8fc;--yellow:#ffc928}
+    *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--dark);line-height:1.6;background:var(--white)}
+    a{text-decoration:none}button{font:inherit}
+    .navbar{background:var(--navy);color:#fff;padding:16px 7%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1000}
+    .logo{color:#fff;font-size:24px;font-weight:800;letter-spacing:1px}.logo span{color:var(--yellow)}
+    .nav-links{display:flex;list-style:none;gap:25px;align-items:center}.nav-links a{color:#fff;font-size:14px;font-weight:600}.nav-links a:hover{color:var(--yellow)}
+    .menu-toggle{display:none;background:transparent;color:#fff;border:0;font-size:27px;cursor:pointer}
+    .hero{min-height:580px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(100deg,rgba(4,18,43,.96),rgba(4,40,86,.80)),url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=85");background-size:cover;background-position:center;color:#fff}
+    .hero-content{max-width:720px}.tagline{color:var(--yellow);font-size:13px;font-weight:bold;letter-spacing:2px;margin-bottom:20px}
+    .hero h1{font-size:clamp(38px,6vw,64px);line-height:1.12;margin-bottom:22px}.hero h1 span{color:var(--yellow)}
+    .hero-content>p:not(.tagline){font-size:17px;color:#e1eaf5;max-width:580px;margin-bottom:30px}
+    .btn{display:inline-block;background:var(--yellow);color:var(--navy);padding:13px 26px;border-radius:6px;font-weight:800;transition:.3s}.btn:hover{background:#fff;transform:translateY(-3px)}
+    .section{padding:80px 8%;text-align:center}.section h2,.contact h2{font-size:34px;color:var(--navy);margin-bottom:12px}
+    .section-intro{color:var(--grey);margin-bottom:40px}.about{background:var(--light)}.about-content{max-width:850px;margin:auto}.about-content p{color:var(--grey);margin-bottom:16px}
+    .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+    .service-card{padding:30px 22px;border-radius:12px;background:var(--light);border:1px solid #e5edf6;transition:.3s}
+    .service-card:hover{transform:translateY(-6px);box-shadow:0 12px 25px rgba(7,26,56,.10)}
+    .service-icon{font-size:38px;margin-bottom:12px}.service-card h3{color:var(--navy);margin-bottom:10px}.service-card p{color:var(--grey);font-size:14px}
+    .packages{background:var(--light)}.package-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:950px;margin:auto}
+    .package-card{background:#fff;padding:35px 24px;border-radius:12px;border:1px solid #e1eaf5;box-shadow:0 5px 18px rgba(0,0,0,.04)}
+    .package-card.featured{border:2px solid var(--blue);transform:translateY(-5px)}
+    .package-card h3{color:var(--navy);font-size:23px}.price{font-size:27px;font-weight:800;color:var(--blue);margin:18px 0}
+    .price small{font-size:12px;color:var(--grey);font-weight:normal}.package-card p:last-child{color:var(--grey);font-size:14px}
+    .small-note{color:var(--grey);margin-top:28px;font-size:14px}
+    .areas{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.areas span{background:var(--light-blue);color:var(--navy);padding:12px 22px;border-radius:30px;font-weight:bold;font-size:14px}
+    .why{background:var(--navy);color:#fff}.why h2{color:#fff}.why .section-intro{color:#d1dceb}
+    .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px}.why-card{padding:20px}
+    .why-card h3{color:var(--yellow);margin-bottom:10px}.why-card p{color:#d1dceb;font-size:14px}
+    .faq-list{max-width:800px;margin:auto;text-align:left}.faq-list details{background:var(--light);padding:18px 20px;border-radius:8px;margin-bottom:12px}
+    .faq-list summary{cursor:pointer;font-weight:bold;color:var(--navy)}.faq-list details p{color:var(--grey);padding-top:12px}
+    .contact{padding:80px 8%;background:var(--light-blue);text-align:center}.contact p{color:var(--grey);margin:12px 0}
+    .contact .btn{margin-top:20px}.contact-details{margin:25px auto;max-width:500px}
+    .footer{background:#041126;color:#fff;text-align:center;padding:30px 15px}.footer strong{color:var(--yellow)}
+    .footer p{font-size:13px;margin:5px 0;color:#cbd5e1}
+    .back-top{position:fixed;right:18px;bottom:18px;width:42px;height:42px;background:var(--blue);color:#fff;display:none;align-items:center;justify-content:center;border-radius:50%;font-size:22px;z-index:900}
+    @media(max-width:768px){.navbar{padding:15px 6%}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:65px;left:0;width:100%;background:var(--navy);flex-direction:column;padding:22px;gap:20px}.nav-links.active{display:flex}.hero{min-height:520px;padding:75px 7%}.section{padding:65px 6%}.section h2,.contact h2{font-size:28px}.package-card.featured{transform:none}}
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo">DEN <span>WEBLINKS</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li>
+      <li><a href="#packages">Packages</a></li><li><a href="#coverage">Coverage</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tagline">CONNECTING PEOPLE. POWERING POSSIBILITIES.</p>
+        <h1>Reliable Internet.<br><span>Unlimited Possibilities.</span></h1>
+        <p>Your trusted partner for fibre internet, Wi-Fi installation, networking and fibre optic solutions in Eldoret, Kenya.</p>
+        <a href="#packages" class="btn">Explore Packages</a>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <h2>About DEN WEBLINKS</h2>
+      <p class="section-intro">Connecting homes and businesses through reliable technology.</p>
+      <div class="about-content">
+        <p>DEN WEBLINKS provides internet connectivity and networking solutions designed to keep homes, businesses and communities connected.</p>
+        <p>Our services include fibre internet, Wi-Fi installation, fibre optic splicing, network installation, troubleshooting and maintenance.</p>
+        <p><strong>Our mission:</strong> To deliver dependable connectivity and practical technology solutions to our customers.</p>
+        <p><strong>Our tagline:</strong> Connecting People. Powering Possibilities.</p>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Our Services</h2><p class="section-intro">Technology solutions you can depend on.</p>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">🌐</div><h3>Fibre Internet</h3><p>Fibre internet connectivity for homes and businesses, subject to coverage availability.</p></article>
+        <article class="service-card"><div class="service-icon">📶</div><h3>Wi-Fi Installation</h3><p>Wi-Fi setup, router configuration and wireless network coverage solutions.</p></article>
+        <article class="service-card"><div class="service-icon">🖧</div><h3>Networking</h3><p>LAN installations, structured cabling and network configuration.</p></article>
+        <article class="service-card"><div class="service-icon">🔗</div><h3>Fibre Splicing</h3><p>Fibre optic splicing and fibre connectivity support.</p></article>
+        <article class="service-card"><div class="service-icon">🛠️</div><h3>Maintenance</h3><p>Network troubleshooting, fault checks and technical maintenance.</p></article>
+      </div>
+    </section>
+
+    <section class="section packages" id="packages">
+      <h2>Internet Packages</h2><p class="section-intro">Choose a package that works for you.</p>
+      <div class="package-grid">
+        <article class="package-card"><h3>10 Mbps</h3><p class="price">KSh 1,500 <small>/ month*</small></p><p>For everyday browsing, communication and general home use.</p></article>
+        <article class="package-card featured"><h3>15 Mbps</h3><p class="price">KSh 2,500 <small>/ month*</small></p><p>For streaming, browsing and multiple connected devices.</p></article>
+        <article class="package-card"><h3>18 Mbps</h3><p class="price">KSh 3,000 <small>/ month*</small></p><p>More speed for connected homes and small businesses.</p></article>
+      </div>
+      <p class="small-note">*Please confirm package terms, monthly billing and availability with DEN WEBLINKS. Other packages may be available.</p>
+    </section>
+
+    <section class="section" id="coverage">
+      <h2>Our Coverage Areas</h2><p class="section-intro">Selected areas in and around Eldoret, Kenya.</p>
+      <div class="areas">
+        <span>Mwanzo</span><span>Mti Moja</span><span>Eastleigh</span><span>West Indies</span>
+        <span>Posta Mawe</span><span>Roady</span><span>Maili Nne</span>
+      </div>
+      <p class="small-note">Contact us to confirm service availability at your exact location.</p>
+    </section>
+
+    <section class="section why">
+      <h2>Why Choose DEN WEBLINKS?</h2><p class="section-intro">Your connection matters to us.</p>
+      <div class="why-grid">
+        <div class="why-card"><h3>Reliable Connectivity</h3><p>Solutions focused on keeping you connected.</p></div>
+        <div class="why-card"><h3>Technical Support</h3><p>Assistance with installation, configuration and troubleshooting.</p></div>
+        <div class="why-card"><h3>Practical Solutions</h3><p>Connectivity options for homes and businesses.</p></div>
+        <div class="why-card"><h3>Local Coverage</h3><p>Serving selected neighbourhoods in Eldoret.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>Frequently Asked Questions</h2><p class="section-intro">A few things customers often want to know.</p>
+      <div class="faq-list">
+        <details><summary>How do I get connected?</summary><p>Contact DEN WEBLINKS and provide your location so the team can confirm coverage and explain the installation process.</p></details>
+        <details><summary>Are all packages available in every area?</summary><p>Availability depends on network coverage. Contact the team to confirm service at your location.</p></details>
+        <details><summary>Do you install Wi-Fi routers?</summary><p>Yes. Wi-Fi installation and router configuration are among the services listed by DEN WEBLINKS.</p></details>
+        <details><summary>Do you provide fibre splicing and network maintenance?</summary><p>Yes. DEN WEBLINKS offers fibre splicing, networking and maintenance services.</p></details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Let's Get You Connected</h2>
+      <p>Talk to DEN WEBLINKS about internet installation and networking solutions.</p>
+      <div class="contact-details">
+        <p><strong>Location:</strong> Mti Moja, Eldoret, Kenya</p>
+        <p><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/254722893933" target="_blank" rel="noopener">+254 722 893 933</a></p>
+        <p><strong>Service areas:</strong> Mwanzo, Mti Moja, Eastleigh, West Indies, Posta Mawe, Roady and Maili Nne.</p>
+      </div>
+      <a class="btn" href="https://wa.me/254722893933" target="_blank" rel="noopener">Chat with Us on WhatsApp</a>
+      <p class="small-note">Call or WhatsApp DEN WEBLINKS for enquiries and installation requests.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>DEN WEBLINKS</strong></p>
+    <p>Connecting People. Powering Possibilities.</p>
+    <p>© <span id="year"></span> DEN WEBLINKS. All rights reserved.</p>
+    <p>Mti Moja, Eldoret, Kenya</p>
+  </footer>
+
+  <a href="#home" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      navLinks.classList.toggle("active");
+      const expanded = navLinks.classList.contains("active");
+      menuToggle.setAttribute("aria-expanded", expanded);
+      menuToggle.textContent = expanded ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const backTop = document.getElementById("backTop");
+    window.addEventListener("scroll", function() {
+      backTop.style.display = window.scrollY > 350 ? "flex" : "none";
+    });
+  </script>
+</body>
+</html>
